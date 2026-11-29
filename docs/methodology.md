@@ -33,14 +33,25 @@ MG follows BEMGE's 1998 sale rather than CREDIREAL's 1997 sale. Selection uses
 credit, deposits and branch networks as well as assets. The bank-selection
 exploration preserves the source calculations behind this choice.
 
-The dictionary's liquidation-stage choices remain unresolved historical
-limitations. AP currently uses its later ordinary-liquidation stage in 1999,
-following extrajudicial liquidation in 1997. RN currently uses the 2000
-ordinary-liquidation stage, following the earlier extrajudicial liquidations
+AP now uses its first exit: BANAP entered extrajudicial liquidation on
+3 September 1997. The conversion to ordinary liquidation on 28 July 1999 is
+recorded only as a later stage. The first full post-event year is 1998, leaving
+only 1996 as a fully pre-event year and 1997 as the transition/reference year.
+This short pre-event history limits dynamic pre-trend diagnostics. RN still uses
+the 2000 ordinary-liquidation stage, following earlier extrajudicial liquidations
 of BANDERN (1990) and BDRN (1994). A later procedural change does not imply
 resumed operations. MT and RO also require care when comparing liquidation
-stages and special administration. Consult the detailed reference document
-before changing any date; rerun preparation and all analyses after a change.
+stages and special administration.
+
+The selected loss-of-state-control years are unchanged for BEA/AM (1999),
+BEG/GO (1999), BEC/CE (1999) and BEP/PI (2000). BEA, BEG and BEC were auctioned
+in 2002, 2001 and 2005, respectively. BEP was incorporated by the publicly
+controlled Banco do Brasil in 2008, not sold to a private buyer. These later
+ownership events are **not** additional or replacement treatment dates.
+The precise effective transfer dates for some federalizations remain a
+historical verification question; keeping the project year does not claim
+that every exact share-transfer instrument has been independently verified.
+See `docs/event_date_update_2026-11.md` for the checked milestones.
 
 ## TWFE and Sun–Abraham
 

@@ -28,6 +28,8 @@ state_dictionary <- read_csv("data/metadata/states.csv", show_col_types = FALSE)
          retained_bank = as.integer(state_code %in% c("DF", "ES", "PA", "RS", "SE")),
          bank_group = if_else(retained_bank == 1,
              "Retained state-owned commercial bank", "All other states"))
+# This dictionary uses the first loss of state control, not later auctions or mergers.
+# AP uses extrajudicial liquidation in 1997, not ordinary liquidation in 1999.
 event_dictionary <- read_csv("data/metadata/state_bank_events.csv", show_col_types = FALSE) |>
   mutate(first_full_treatment_year = if_else(loss_of_control == 1,
                                             event_year + cfg$treatment_lag, NA_integer_))

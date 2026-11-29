@@ -39,6 +39,31 @@ source and selection note. It is deliberately separate from downloaded data.
 Read the source/page references in `state_bank_event_selection_sources.docx`
 for the event-by-event audit. The dictionary is not silently corrected by code.
 
+### Reviewed institutional events (November 2026)
+
+The event remains **loss of state control**. Later private auctions, ordinary
+liquidation stages, and public-bank incorporation are described but never
+substituted for the selected model date.
+
+- **AP / BANAP:** extrajudicial liquidation began 3 September 1997;
+  ordinary liquidation followed 28 July 1999. Source: [BCB historical book,
+  table 6, printed p. 59](https://www.bcb.gov.br/htms/public/BancosEstaduais/livro_bancos_estaduais.pdf).
+- **AM / BEA:** federalization year 1999 retained; later auction 24 January
+  2002. Source: [BCB bank auction receipts](https://www.bcb.gov.br/lid/gedes/receitasPrivatizacaodolares.ASP?frame=1&id=).
+- **GO / BEG:** federalization year 1999 retained; later auction 4 December
+  2001. Source: [BCB bank auction receipts](https://www.bcb.gov.br/lid/gedes/receitasPrivatizacaodolares.ASP?frame=1&id=).
+- **CE / BEC:** federalization year 1999 retained; later private auction
+  21 December 2005. Source: [BNDES privatization history](https://www.bndes.gov.br/wps/portal/site/home/transparencia/desestatizacao/projetos-encerrados/historico).
+- **PI / BEP:** federalization year 2000 retained; the [BCB/CMN record](https://www.bcb.gov.br/conteudo/cmn/AtasCmn/Ata_0749_CMN.pdf)
+  states federal control transferred in March 2000. The bank was
+  [incorporated by Banco do Brasil on 28 November 2008](https://ri.bb.com.br/faq/incorporacao-bep/),
+  rather than sold to a private bank.
+
+The federalization years in the existing model dictionary have not been
+reassigned using the subsequent ownership milestones. See
+`docs/event_date_update_2026-11.md` for the explicit timing check and
+sensitivity comparison.
+
 `bank_assets_1996.csv` is a manual transcription of the historical book's
 December 1996 asset table, with provenance columns retained. It supports the
 bank-selection audit; missing IF.data measures are not imputed from assets.

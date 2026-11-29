@@ -1,0 +1,17 @@
+# Downloaded data and generated files
+data/raw/**
+data/processed/**
+outputs/**
+.R-library/
+validation_reference/
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+Rplots.pdf
+*.log
+*.aux
+*.tmp
+.DS_Store
+Thumbs.db
+node_modules/

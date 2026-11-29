@@ -1,0 +1,31 @@
+id,figure,pdf,category,gdp_definition
+1,01_gdp_three_series_correct.png,01_gdp_three_series_correct.pdf,GDP source comparison,official and reconstructed segments
+2,02_gdp_official_overlap_difference.png,02_gdp_official_overlap_difference.pdf,GDP source comparison,official overlap only
+3,03_gdp_state_revision_heatmap.png,03_gdp_state_revision_heatmap.pdf,GDP source comparison,official overlap only
+4,04_debt_gdp_three_series_correct.png,04_debt_gdp_three_series_correct.pdf,GDP source comparison,official and reconstructed segments
+5,05_debt_gdp_by_group_calendar.png,05_debt_gdp_by_group_calendar.pdf,"Debt/GDP, groups and regions",revised plus reconstructed splice
+6,06_debt_gdp_groups_event_time.png,06_debt_gdp_groups_event_time.pdf,"Debt/GDP, groups and regions",revised plus reconstructed splice
+7,07_debt_gdp_north_ne_calendar.png,07_debt_gdp_north_ne_calendar.pdf,"Debt/GDP, groups and regions",revised plus reconstructed splice
+8,08_debt_gdp_south_se_calendar.png,08_debt_gdp_south_se_calendar.pdf,"Debt/GDP, groups and regions",revised plus reconstructed splice
+9,09_debt_gdp_north_ne_event.png,09_debt_gdp_north_ne_event.pdf,"Debt/GDP, groups and regions",revised plus reconstructed splice
+10,10_debt_gdp_south_se_event.png,10_debt_gdp_south_se_event.pdf,"Debt/GDP, groups and regions",revised plus reconstructed splice
+11,11_union_debt_gdp_by_group.png,11_union_debt_gdp_by_group.pdf,Alternative outcomes,revised plus reconstructed splice
+12,12_gdp_share_by_group.png,12_gdp_share_by_group.pdf,Alternative outcomes,revised plus reconstructed splice
+13,13_annual_change_debt_gdp.png,13_annual_change_debt_gdp.pdf,Alternative outcomes,revised plus reconstructed splice
+14,14_annual_log_nominal_debt.png,14_annual_log_nominal_debt.pdf,Alternative outcomes,no GDP used
+15,15_log_debt_gdp.png,15_log_debt_gdp.pdf,Alternative outcomes,revised plus reconstructed splice
+16,16_annual_change_debt_gdp_event.png,16_annual_change_debt_gdp_event.pdf,Alternative outcomes,revised plus reconstructed splice
+17,17_annual_log_debt_event.png,17_annual_log_debt_event.pdf,Alternative outcomes,no GDP used
+18,18_federalization_calendar.png,18_federalization_calendar.pdf,Event-type trajectories,revised plus reconstructed splice
+19,19_direct_sale_calendar.png,19_direct_sale_calendar.pdf,Event-type trajectories,revised plus reconstructed splice
+20,20_liquidation_calendar.png,20_liquidation_calendar.pdf,Event-type trajectories,revised plus reconstructed splice
+21,21_federalization_event.png,21_federalization_event.pdf,Event-type trajectories,revised plus reconstructed splice
+22,22_direct_sale_event.png,22_direct_sale_event.pdf,Event-type trajectories,revised plus reconstructed splice
+23,23_liquidation_event.png,23_liquidation_event.pdf,Event-type trajectories,revised plus reconstructed splice
+24,24_sa_annual_debt_ratio_change.png,24_sa_annual_debt_ratio_change.pdf,Sun-Abraham event studies,revised plus reconstructed splice
+25,25_sa_annual_nominal_log_change.png,25_sa_annual_nominal_log_change.pdf,Sun-Abraham event studies,no GDP used
+26,26_sa_federalization.png,26_sa_federalization.pdf,Sun-Abraham event studies,revised plus reconstructed splice
+27,27_sa_direct_sale.png,27_sa_direct_sale.pdf,Sun-Abraham event studies,revised plus reconstructed splice
+28,28_sa_liquidation.png,28_sa_liquidation.pdf,Sun-Abraham event studies,revised plus reconstructed splice
+29,29_sa_north_northeast.png,29_sa_north_northeast.pdf,Sun-Abraham event studies,revised plus reconstructed splice
+30,30_sa_south_southeast.png,30_sa_south_southeast.pdf,Sun-Abraham event studies,revised plus reconstructed splice

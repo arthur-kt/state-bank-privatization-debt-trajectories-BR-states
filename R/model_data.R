@@ -1,3 +1,15 @@
+# Check that the cached panel uses the dates from the current event dictionary.
+# If dates differ, run preparation before estimating a model.
+selected_events <- read_csv("data/metadata/state_bank_events.csv", show_col_types = FALSE) |>
+  select(state_code, event_type, event_year) |>
+  arrange(state_code)
+panel_events <- read_csv("data/processed/state_panel.csv", show_col_types = FALSE) |>
+  distinct(state_code, event_type, event_year) |>
+  arrange(state_code)
+if (!isTRUE(all.equal(selected_events, panel_events, check.attributes = FALSE))) {
+  stop("Cached event dates are out of date. Run scripts/01_prepare_data.R before the models.")
+}
+
 # Construct the common model sample before selecting an outcome.
 model_panel <- read_csv("data/processed/state_panel.csv", show_col_types = FALSE) |>
   arrange(state_code, year) |>

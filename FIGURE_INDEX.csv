@@ -1,0 +1,35 @@
+category,path
+Four-group trajectories (two GDP scenarios),outputs/robustness/adjusted_gdp_2016/figures/two_versions/adjusted_1996_2016_calendar.png
+Four-group trajectories (two GDP scenarios),outputs/robustness/adjusted_gdp_2016/figures/two_versions/adjusted_1996_2016_event_time.png
+Four-group trajectories (two GDP scenarios),outputs/robustness/adjusted_gdp_2016/figures/two_versions/original_1996_2012_calendar.png
+Four-group trajectories (two GDP scenarios),outputs/robustness/adjusted_gdp_2016/figures/two_versions/original_1996_2012_event_time.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/01_gdp_three_series_correct.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/02_gdp_official_overlap_difference.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/03_gdp_state_revision_heatmap.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/04_debt_gdp_three_series_correct.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/05_debt_gdp_by_group_calendar.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/06_debt_gdp_groups_event_time.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/07_debt_gdp_north_ne_calendar.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/08_debt_gdp_south_se_calendar.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/09_debt_gdp_north_ne_event.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/10_debt_gdp_south_se_event.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/11_union_debt_gdp_by_group.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/12_gdp_share_by_group.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/13_annual_change_debt_gdp.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/14_annual_log_nominal_debt.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/15_log_debt_gdp.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/16_annual_change_debt_gdp_event.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/17_annual_log_debt_event.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/18_federalization_calendar.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/19_direct_sale_calendar.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/20_liquidation_calendar.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/21_federalization_event.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/22_direct_sale_event.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/23_liquidation_event.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/24_sa_annual_debt_ratio_change.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/25_sa_annual_nominal_log_change.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/26_sa_federalization.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/27_sa_direct_sale.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/28_sa_liquidation.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/29_sa_north_northeast.png
+Previously corrected Python figures (extended panel; archived),outputs/robustness/adjusted_gdp_2016/previous_python_figures/30_sa_south_southeast.png

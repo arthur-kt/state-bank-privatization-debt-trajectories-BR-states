@@ -1,6 +1,7 @@
 # Run each script in an isolated environment and in dependency order.
 source("config/settings.R", local = TRUE)
-core_scripts <- c("scripts/01_prepare_data.R", "scripts/02_eda.R",
+core_scripts <- c("scripts/01_prepare_data.R",
+                  "scripts/tests/01_verify_event_dates.R", "scripts/02_eda.R",
                   "scripts/exploration/01_bank_importance_matching.R",
                   "scripts/exploration/02_matched_trajectories.R",
                   "scripts/exploration/03_bank_selection.R",
