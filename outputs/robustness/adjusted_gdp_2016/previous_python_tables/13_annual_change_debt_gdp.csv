@@ -1,0 +1,43 @@
+year,group,value,n_states
+1996,States losing bank control,,20
+1996,States retaining banks,,5
+1997,States losing bank control,-0.14995816685439503,20
+1997,States retaining banks,-0.8011938537154564,5
+1998,States losing bank control,2.1889871796597093,20
+1998,States retaining banks,1.272570972145958,5
+1999,States losing bank control,3.5399867425446274,20
+1999,States retaining banks,1.6667776108367627,5
+2000,States losing bank control,-1.522199862006269,20
+2000,States retaining banks,-0.44806101311772417,5
+2001,States losing bank control,-0.6995886185095209,20
+2001,States retaining banks,-0.1637037735767302,5
+2002,States losing bank control,0.8929813381236968,20
+2002,States retaining banks,0.5412421743634674,5
+2003,States losing bank control,-2.6186017232775622,20
+2003,States retaining banks,-1.5731679499415354,5
+2004,States losing bank control,-1.3919047006562915,20
+2004,States retaining banks,-0.22463475580833786,5
+2005,States losing bank control,-1.5045580161217398,20
+2005,States retaining banks,-0.769732514538604,5
+2006,States losing bank control,-1.642626496602789,20
+2006,States retaining banks,-0.7701492953850059,5
+2007,States losing bank control,-1.7365324325680933,20
+2007,States retaining banks,-0.9179416590893978,5
+2008,States losing bank control,-1.0102382001773098,20
+2008,States retaining banks,-0.5042856522980801,5
+2009,States losing bank control,-0.8054325531273614,20
+2009,States retaining banks,-0.4751560709448581,5
+2010,States losing bank control,-0.3029031135001702,20
+2010,States retaining banks,-0.49140503369133215,5
+2011,States losing bank control,-0.8668085691697203,20
+2011,States retaining banks,-0.3375885493537278,5
+2012,States losing bank control,0.37085368753047604,20
+2012,States retaining banks,0.015915467663678084,5
+2013,States losing bank control,0.5064165376283775,20
+2013,States retaining banks,-0.09460215691981401,5
+2014,States losing bank control,0.06523239546919972,20
+2014,States retaining banks,0.0863218673612038,5
+2015,States losing bank control,-0.004916381296798234,20
+2015,States retaining banks,0.5474793587339037,5
+2016,States losing bank control,-0.1487448772330509,20
+2016,States retaining banks,-0.17322985200017177,5

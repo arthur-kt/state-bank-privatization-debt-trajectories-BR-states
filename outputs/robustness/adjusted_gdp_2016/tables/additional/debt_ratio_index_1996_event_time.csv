@@ -1,0 +1,51 @@
+relative_year,comparison_group,mean_value
+-5,Lost bank control,100
+-5,Retained bank,100
+-4,Lost bank control,99.8153687961277
+-4,Retained bank,99.12634909490097
+-3,Lost bank control,98.84403895422014
+-3,Retained bank,98.91841202321143
+-2,Lost bank control,97.94644056237698
+-2,Retained bank,104.04492733262997
+-1,Lost bank control,110.51783178287604
+-1,Retained bank,111.63414040221814
+0,Lost bank control,127.8476948621972
+0,Retained bank,117.98505062004114
+1,Lost bank control,132.2466693764648
+1,Retained bank,124.26435312452824
+2,Lost bank control,134.38717237690466
+2,Retained bank,128.05968783333535
+3,Lost bank control,129.71839800540837
+3,Retained bank,124.7438963677972
+4,Lost bank control,120.7293140004645
+4,Retained bank,118.7393996049231
+5,Lost bank control,118.95692580329941
+5,Retained bank,110.75574996558447
+6,Lost bank control,114.49875138697323
+6,Retained bank,99.55923969183753
+7,Lost bank control,102.06511861328003
+7,Retained bank,90.35680115870078
+8,Lost bank control,92.05415088593902
+8,Retained bank,82.20855445281255
+9,Lost bank control,83.64653212731866
+9,Retained bank,76.00655621146929
+10,Lost bank control,77.96310547028489
+10,Retained bank,70.39837020422796
+11,Lost bank control,73.95935257561278
+11,Retained bank,65.89010059854688
+12,Lost bank control,71.91886905999533
+12,Retained bank,62.823266289095734
+13,Lost bank control,79.27143424383068
+13,Retained bank,61.29095949322072
+14,Lost bank control,76.6805314718618
+14,Retained bank,61.501214579046255
+15,Lost bank control,81.76483929116499
+15,Retained bank,64.07349231279251
+16,Lost bank control,95.42030651005473
+16,Retained bank,65.90412839269055
+17,Lost bank control,113.2497997349188
+17,Retained bank,66.82777283264909
+18,Lost bank control,78.11368248556255
+18,Retained bank,68.66935704604997
+19,Lost bank control,169.17488802317848
+19,Retained bank,67.23304670486954

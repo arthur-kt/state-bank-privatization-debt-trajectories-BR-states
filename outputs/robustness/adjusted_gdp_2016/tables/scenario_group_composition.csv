@@ -1,0 +1,9 @@
+event_group,states,scenario
+Direct sale,6,original_1996_2012
+Federalization,7,original_1996_2012
+Liquidation,7,original_1996_2012
+Retained bank,5,original_1996_2012
+Direct sale,6,adjusted_1996_2016
+Federalization,7,adjusted_1996_2016
+Liquidation,7,adjusted_1996_2016
+Retained bank,5,adjusted_1996_2016

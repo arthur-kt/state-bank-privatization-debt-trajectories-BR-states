@@ -1,0 +1,39 @@
+event_h,group,value,n_anchors
+-4,States losing bank control,0.18642539661458765,6
+-4,States retaining banks,0.10296146314468337,6
+-3,States losing bank control,0.18090294134586904,12
+-3,States retaining banks,0.10135129277575348,12
+-2,States losing bank control,0.18863111923290113,16
+-2,States retaining banks,0.10410170948366351,16
+-1,States losing bank control,0.18692139851305115,20
+-1,States retaining banks,0.11029896356331263,20
+0,States losing bank control,0.20987543340998416,20
+0,States retaining banks,0.11504004621310127,20
+1,States losing bank control,0.2149610072154881,20
+1,States retaining banks,0.11943592199295343,20
+2,States losing bank control,0.21407778552392775,20
+2,States retaining banks,0.12194876532859922,20
+3,States losing bank control,0.20224409913011016,20
+3,States retaining banks,0.11830372502554269,20
+4,States losing bank control,0.18784698549596984,20
+4,States retaining banks,0.11339284483050142,20
+5,States losing bank control,0.17498372732568984,20
+5,States retaining banks,0.10834568307788126,20
+6,States losing bank control,0.16206499096301685,20
+6,States retaining banks,0.1000565360547585,20
+7,States losing bank control,0.14775558041041337,20
+7,States retaining banks,0.09321035665403707,20
+8,States losing bank control,0.1333192122335599,20
+8,States retaining banks,0.08587847589070402,20
+9,States losing bank control,0.1209809501877134,20
+9,States retaining banks,0.07955584433065316,20
+10,States losing bank control,0.11171648590944354,20
+10,States retaining banks,0.07388861463613842,20
+11,States losing bank control,0.10681565880118886,20
+11,States retaining banks,0.06961950244902608,20
+12,States losing bank control,0.10068256499153024,20
+12,States retaining banks,0.0666661021823918,20
+13,States losing bank control,0.1048294928404752,20
+13,States retaining banks,0.06486251696067379,20
+14,States losing bank control,0.10144281556802155,20
+14,States retaining banks,0.0644249086743042,20

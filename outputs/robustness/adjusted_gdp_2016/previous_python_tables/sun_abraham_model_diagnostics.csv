@@ -1,0 +1,8 @@
+chart,states,treated_states,controls,rank,columns,observations,clusters,df
+annual_debt_ratio_change,24,20,4,138,138,480,24,23
+annual_nominal_log_change,24,20,4,138,138,478,24,23
+federalization,11,7,4,91,91,231,11,10
+direct_sale,10,6,4,130,130,210,10,9
+liquidation,11,7,4,111,111,231,11,10
+north_northeast,15,13,2,135,135,315,15,14
+south_southeast,7,5,2,87,87,147,7,6

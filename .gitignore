@@ -1,7 +1,6 @@
 # Downloaded data and generated files
 data/raw/**
 data/processed/**
-outputs/**
 .R-library/
 validation_reference/
 .Rhistory

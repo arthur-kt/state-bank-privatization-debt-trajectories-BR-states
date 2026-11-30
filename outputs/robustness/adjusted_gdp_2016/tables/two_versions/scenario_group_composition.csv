@@ -1,0 +1,3 @@
+scenario,last_year,observations,states,federalization_states,direct_sale_states,liquidation_states,retained_states,gdp_1996_2001,calendar_chart,event_chart
+original_1996_2012,2012,425,25,7,6,7,5,original official reference 2002,original_1996_2012_calendar.png,original_1996_2012_event_time.png
+adjusted_1996_2016,2016,525,25,7,6,7,5,"researcher reconstructed, not official",adjusted_1996_2016_calendar.png,adjusted_1996_2016_event_time.png
